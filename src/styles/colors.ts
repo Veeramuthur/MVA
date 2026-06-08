@@ -1,0 +1,17 @@
+export const Colors = {
+  primary: '#E60000',
+  primaryDark: '#CC0000',
+  primaryLight: '#FF3333',
+  white: '#FFFFFF',
+  black: '#000000',
+  background: '#F4F4F4',
+  cardBg: '#FFFFFF',
+  text: '#1A1A1A',
+  textSecondary: '#666666',
+  textMuted: '#999999',
+  border: '#E0E0E0',
+  shadow: 'rgba(0, 0, 0, 0.08)',
+  success: '#4CAF50',
+  dataBarBg: 'rgba(255, 255, 255, 0.3)',
+  dataBarFill: '#FFFFFF',
+};
